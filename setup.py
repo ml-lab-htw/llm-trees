@@ -3,7 +3,7 @@ from setuptools import find_packages, setup
 
 setup(
     name='llm-trees',
-    version='0.3.0',
+    version='0.3.1',
     description='Zero-shot decision tree induction and embedding using large language models',
     author='Ricardo Knauer, Mario Koddenbrock',
     author_email='ricardo.knauer@htw-berlin.de',
